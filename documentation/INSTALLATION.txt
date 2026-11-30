@@ -1,0 +1,121 @@
+
+ESTATEPRO
+INSTALLATION GUIDE
+Version 1.0
+
+========================================
+1. REQUIREMENTS
+========================================
+
+EstatePro is a static HTML website template.
+
+To use this template, you need:
+
+- A computer or laptop
+- A modern web browser (Chrome, Firefox, Edge, or Safari)
+- A text editor (Notepad or Visual Studio Code)
+
+No server-side software or database is required to preview the website.
+
+========================================
+2. EXTRACT THE TEMPLATE
+========================================
+
+If you received EstatePro as a ZIP file:
+
+1. Locate the downloaded ZIP file.
+2. Right-click the ZIP file.
+3. Select "Extract All".
+4. Choose a destination folder.
+5. Open the extracted EstatePro folder.
+
+========================================
+3. OPEN THE WEBSITE
+========================================
+
+1. Open the EstatePro folder.
+2. Find the file named index.html.
+3. Double-click index.html.
+4. Your default web browser will open the homepage.
+
+Use the navigation menu to visit the other pages:
+
+- Home
+- Properties
+- About
+- Contact
+
+========================================
+4. UPLOAD TO WEB HOSTING
+========================================
+
+To make your website accessible online:
+
+1. Purchase a domain and hosting plan.
+2. Open your hosting control panel.
+3. Locate File Manager.
+4. Open the public_html folder (or your hosting provider's website root folder).
+5. Upload the complete contents of the EstatePro folder.
+6. Make sure index.html is directly inside the website root folder.
+7. Visit your domain to check the website.
+
+IMPORTANT:
+Upload all folders and files, including css, js, and images. Do not upload only the HTML files.
+
+========================================
+5. CUSTOMIZE YOUR WEBSITE
+========================================
+
+Before publishing, update the following:
+
+- Replace the EstatePro logo with your own logo.
+- Update agency name and website text.
+- Replace sample property information and prices.
+- Replace demonstration property images with licensed images.
+- Add your own contact information.
+- Review all navigation links.
+
+To change the website appearance, edit:
+
+css/style.css
+
+To change interactive features, edit:
+
+js/script.js
+
+========================================
+6. CONTACT FORM NOTICE
+========================================
+
+The included contact form is for demonstration purposes.
+
+It does not automatically send messages or store inquiries.
+
+To receive customer inquiries, connect the form to a suitable form-processing service or backend.
+
+========================================
+7. PROPERTY SEARCH NOTICE
+========================================
+
+The property search is a front-end demonstration.
+
+It does not connect to a live property database or external real estate service.
+
+========================================
+8. FINAL CHECKLIST
+========================================
+
+Before publishing your website:
+
+[ ] Check that all pages open correctly.
+[ ] Check that the logo displays properly.
+[ ] Check that all images load correctly.
+[ ] Test the navigation links.
+[ ] Test the property search demonstration.
+[ ] Check the website on mobile and desktop.
+[ ] Replace all sample content.
+[ ] Confirm that you have permission to use all images.
+
+========================================
+END OF INSTALLATION GUIDE
+========================================

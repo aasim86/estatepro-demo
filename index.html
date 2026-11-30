@@ -1,0 +1,226 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Discover exceptional properties with EstatePro. Find your dream home, explore premium listings and connect with trusted real estate experts.">
+  <meta name="theme-color" content="#123d30">
+  <title>EstatePro | Find Your Place. Find Your Home.</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <a class="logo" href="index.html" aria-label="EstatePro Home">
+    <img src="images/estatepro-logo.png" alt="EstatePro Logo">
+  </a>
+
+  <nav class="main-nav" aria-label="Main navigation">
+    <a class="active" href="index.html">Home</a>
+    <a href="properties.html">Properties</a>
+    <a href="about.html">About</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+
+  <a class="nav-cta" href="contact.html">Let's Talk <span>↗</span></a>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="hero-content">
+      <span class="eyebrow">YOUR NEXT CHAPTER STARTS HERE</span>
+      <h1>Find Your Place.<br>Find Your <em>Home.</em></h1>
+      <p>Discover exceptional properties in the locations you love. Let us help you find the right place to call home.</p>
+
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="properties.html">Explore Properties ↗</a>
+        <a class="btn btn-outline" href="about.html">Discover Our Story</a>
+      </div>
+
+      <div class="hero-note">
+        <span class="note-dot"></span>
+        A better way to find where you belong
+      </div>
+    </div>
+
+    <div class="hero-image">
+      <img src="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=1400&q=85" alt="Modern luxury home surrounded by landscaping">
+      <div class="image-label">
+        <span>FEATURED COLLECTION</span>
+        <strong>Spaces made for living.</strong>
+      </div>
+    </div>
+
+    <div class="hero-index">01 <span>/ 04</span></div>
+  </section>
+
+  <section class="search-section">
+    <div class="search-heading">
+      <span class="eyebrow">START YOUR SEARCH</span>
+      <h2>Find a property that feels right.</h2>
+    </div>
+
+    <form class="property-search" id="propertySearch">
+      <label>I'm looking for
+        <select id="listingType">
+          <option value="all">Any property</option>
+          <option value="sale">Buy a property</option>
+          <option value="rent">Rent a property</option>
+        </select>
+      </label>
+
+      <label>Property type
+        <select id="propertyType">
+          <option value="all">All types</option>
+          <option value="House">House</option>
+          <option value="Apartment">Apartment</option>
+          <option value="Villa">Villa</option>
+        </select>
+      </label>
+
+      <label>Location
+        <input id="locationSearch" type="text" placeholder="Enter a location">
+      </label>
+
+      <button class="btn btn-primary search-btn" type="submit">Search ↗</button>
+    </form>
+  </section>
+
+  <section class="properties-section">
+    <div class="section-top">
+      <div>
+        <span class="eyebrow">HANDPICKED FOR YOU</span>
+        <h2>Explore exceptional<br><em>properties.</em></h2>
+      </div>
+      <a class="text-link" href="properties.html">View all properties ↗</a>
+    </div>
+
+    <div class="property-grid">
+
+      <article class="property-card" data-type="sale" data-property="House" data-location="Beverly Hills">
+        <a class="property-photo" href="property-details.html">
+          <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=900&q=85" alt="Contemporary luxury house">
+          <span class="property-tag">FOR SALE</span>
+        </a>
+        <div class="property-info">
+          <span class="property-location">BEVERLY HILLS, CALIFORNIA</span>
+          <h3>Modern Hillside Residence</h3>
+          <div class="property-meta">
+            <span>4 Beds</span><span>3 Baths</span><span>2,800 Sq Ft</span>
+          </div>
+          <div class="property-bottom">
+            <strong>$1,250,000</strong>
+            <a href="property-details.html">View Details ↗</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="property-card" data-type="rent" data-property="Apartment" data-location="New York">
+        <a class="property-photo" href="property-details.html">
+          <img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=900&q=85" alt="Elegant modern apartment interior">
+          <span class="property-tag">FOR RENT</span>
+        </a>
+        <div class="property-info">
+          <span class="property-location">MANHATTAN, NEW YORK</span>
+          <h3>City View Luxury Apartment</h3>
+          <div class="property-meta">
+            <span>2 Beds</span><span>2 Baths</span><span>1,400 Sq Ft</span>
+          </div>
+          <div class="property-bottom">
+            <strong>$4,500 / mo</strong>
+            <a href="property-details.html">View Details ↗</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="property-card" data-type="sale" data-property="Villa" data-location="Miami">
+        <a class="property-photo" href="property-details.html">
+          <img src="https://images.unsplash.com/photo-1613490493576-7fde63acd811?auto=format&fit=crop&w=900&q=85" alt="Modern tropical luxury villa">
+          <span class="property-tag">FOR SALE</span>
+        </a>
+        <div class="property-info">
+          <span class="property-location">MIAMI, FLORIDA</span>
+          <h3>The Palm Garden Villa</h3>
+          <div class="property-meta">
+            <span>5 Beds</span><span>4 Baths</span><span>3,600 Sq Ft</span>
+          </div>
+          <div class="property-bottom">
+            <strong>$2,100,000</strong>
+            <a href="property-details.html">View Details ↗</a>
+          </div>
+        </div>
+      </article>
+
+    </div>
+
+    <p class="demo-disclaimer">Sample properties and prices are for demonstration purposes only.</p>
+  </section>
+
+  <section class="why-section">
+    <div class="why-image">
+      <img src="https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=1100&q=85" alt="Bright contemporary home interior">
+    </div>
+
+    <div class="why-content">
+      <span class="eyebrow">THE ESTATEPRO DIFFERENCE</span>
+      <h2>More than a property.<br><em>A place to belong.</em></h2>
+
+      <p>Finding the right property is about more than walls and windows. It's about discovering a space that fits your lifestyle and future.</p>
+
+      <div class="benefit">
+        <span>01</span>
+        <div>
+          <strong>Personal Guidance</strong>
+          <p>Support through every step of your property journey.</p>
+        </div>
+      </div>
+
+      <div class="benefit">
+        <span>02</span>
+        <div>
+          <strong>Thoughtful Selection</strong>
+          <p>Explore carefully presented homes and spaces.</p>
+        </div>
+      </div>
+
+      <div class="benefit">
+        <span>03</span>
+        <div>
+          <strong>Clear Communication</strong>
+          <p>Get the information you need to move forward confidently.</p>
+        </div>
+      </div>
+
+      <a class="btn btn-primary" href="about.html">More About Us ↗</a>
+    </div>
+  </section>
+
+  <section class="cta-section">
+    <span class="eyebrow">YOUR NEXT MOVE STARTS HERE</span>
+    <h2>Let's find somewhere<br><em>you'll love coming home to.</em></h2>
+    <a class="btn btn-light" href="contact.html">Talk to Our Team ↗</a>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <a class="logo footer-logo" href="index.html">Estate<span>Pro.</span></a>
+  <p>Thoughtful spaces. Better living.</p>
+
+  <div class="footer-links">
+    <a href="properties.html">Properties</a>
+    <a href="about.html">About</a>
+    <a href="contact.html">Contact</a>
+  </div>
+
+  <small>© 2026 EstatePro. Demo website template. All rights reserved.</small>
+</footer>
+
+<script src="js/script.js"></script>
+</body>
+</html>
